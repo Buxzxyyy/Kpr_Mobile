@@ -1,0 +1,14 @@
+.kpr-tooling/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+android/.gradle/
+android/local.properties
+android/key.properties
+.idea/
+*.iml
+hs_err_pid*.log
+java_pid*.hprof
